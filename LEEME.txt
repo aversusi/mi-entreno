@@ -1,42 +1,63 @@
-MI ENTRENO — APP PARA iPHONE/iPAD
-================================
+MI ENTRENO 2 — APP PARA iPHONE, iPAD Y ORDENADOR
+================================================
 
-Contenido
-- index.html: interfaz de la app
-- app.js: rutinas de fuerza A1/B1/C1 y A2/B2/C2, bicicleta y pies
-- styles.css: diseño adaptable a móvil y tableta
-- manifest.webmanifest y service-worker.js: instalación y uso sin conexión
-- icons/: iconos de la aplicación
-- .nojekyll: facilita la publicación en GitHub Pages
+Versión de diciembre de 2026. Aplicación estática, sin servidores de datos,
+cuentas, suscripciones ni dependencias de terceros.
 
-PRUEBA EN ORDENADOR
-Abre index.html en un navegador de ordenador. Podrás navegar entre días,
-marcar ejercicios y registrar cargas. En algunos navegadores las funciones
-locales de archivos pueden estar restringidas: para instalarla en iOS debes
-publicarla en una dirección HTTPS.
+FUNCIONES
+- Ciclo de dos semanas: fuerza A1/B1/C1 y A2/B2/C2.
+- Bicicleta con cronómetro y progresión 15, 25, 30, 40 minutos.
+- Ejercicios de pies, estabilidad y rodilla.
+- Métodos por ejercicio: tradicional, escalera ascendente, escalera
+  descendente, escalera subida-bajada, pirámide de carga y por tiempo.
+- Registro REAL por serie: objetivo, repeticiones/segundos hechos, carga,
+  unidad de carga, repeticiones en reserva (RIR), fallo muscular y número
+  de intento fallido, o suspensión por dolor.
+- Tiempos de preparación, trabajo y descanso, con pitido en la página activa.
+- Cambio de ejercicio por alternativas y adición de ejercicios a rutinas.
+- Historial por ejercicio y exportación JSON y CSV para análisis.
 
-INSTALAR EN IPHONE / IPAD
-1. Crea un repositorio público en GitHub, por ejemplo 'mi-entreno'.
-2. Sube TODOS los archivos de esta carpeta al directorio raíz del repositorio.
-3. GitHub: Settings > Pages > Build and deployment > Deploy from a branch.
-   Selecciona rama main, carpeta /(root), y guarda.
-4. Abre en Safari la dirección que GitHub Pages indique, normalmente
-   https://TU-USUARIO.github.io/mi-entreno/
-5. En Safari pulsa Compartir > Añadir a pantalla de inicio > Añadir.
-6. Tras la primera carga, la app podrá funcionar sin conexión (conserva
-   el mismo icono de instalación).
+USO
+1. Publica el contenido de esta carpeta en un alojamiento HTTPS de archivos
+   estáticos (por ejemplo, GitHub Pages).
+2. En iPhone o iPad, abre la dirección publicada en Safari y utiliza
+   Compartir > Añadir a pantalla de inicio.
+3. En Ajustes, elige el lunes de comienzo del ciclo de entrenamiento.
+4. Desde Mi día, pulsa Registrar para abrir cada ejercicio y las series.
+5. En Configurar método, puedes elegir escalera, pirámide, tiempos de
+   preparación y descanso. Cambiar el método sustituye el plan de series
+   DE ESA FECHA si confirmas la operación.
+6. Al finalizar una serie, escribe sus resultados reales y marca la casilla.
+7. Guarda copias JSON regularmente. El CSV sirve para analizar la evolución.
 
-DATOS Y PRIVACIDAD
-- El seguimiento se guarda localmente en cada navegador/dispositivo.
-- NO existe una cuenta, nube ni sincronización automática entre iPhone/iPad.
-- En Ajustes puedes exportar e importar una copia JSON de todos los datos.
-- No introduzcas datos médicos personales en los archivos que publiques.
-- El programa por defecto arranca el lunes 21-12-2026, pero puedes modificarlo
-  en Ajustes; utiliza siempre un lunes.
-- Para rodillo: primera sesión registrada 15 min, segunda 25, tercera 30,
-  cuarta y posteriores 40. Puedes registrar el tiempo real.
+CONSERVACIÓN DE DATOS
+Si publicas esta versión en la misma dirección/origen que la primera,
+intenta importar automáticamente los registros guardados por la versión 1.
+La copia JSON de la versión 1 también se puede importar manualmente.
+No se sincroniza entre dispositivos: el iPhone y el iPad necesitarán copia
+exportada/importada hasta instalar una base de datos sincronizada.
+El almacenamiento local del navegador puede eliminarse; no sustituye a
+las copias de seguridad.
 
-SALUD
-Programa de entrenamiento orientativo y adaptable. Ajusta la profundidad,
-las cargas y el rango de movimiento a tu tolerancia. Si aparecen dolor
-o síntomas articulares, reduce la carga y consulta a un profesional.
+LIMITACIONES
+- Los GIF/vídeos instructivos por ejercicio todavía no están incorporados.
+- El sonido, las vibraciones y los temporizadores pueden quedar limitados
+  por iOS cuando la aplicación está en segundo plano o bloqueada.
+- La app NO prescribe automáticamente pesos en la pirámide: cada carga se
+  elige y registra manualmente.
+- El cronómetro de bici registra minutos; la precisión queda reducida al
+  introducir o guardar la duración en minutos.
+- El análisis avanzado de tendencias, alertas y medidas corporales queda
+  para una fase posterior.
+- El registro no sustituye recomendaciones de un profesional sanitario.
+  Ajusta los ejercicios a tu movilidad, tolerancia y necesidades individuales.
+
+ESTRUCTURA
+index.html, styles.css, app.js, service-worker.js,
+manifest.webmanifest e iconos en icons/.
+
+PUBLICACION PUBLICA
+- Este paquete no incluye nombre, edad, medidas, diagnósticos ni registros personales.
+- Publica solo los archivos de la aplicación, nunca los JSON exportados con tus datos.
+- Al actualizar desde la version 1, se intenta recuperar el historial local;
+  antes de publicar, exporta copia de seguridad JSON desde la version 1.
