@@ -1,0 +1,42 @@
+MI ENTRENO — APP PARA iPHONE/iPAD
+================================
+
+Contenido
+- index.html: interfaz de la app
+- app.js: rutinas de fuerza A1/B1/C1 y A2/B2/C2, bicicleta y pies
+- styles.css: diseño adaptable a móvil y tableta
+- manifest.webmanifest y service-worker.js: instalación y uso sin conexión
+- icons/: iconos de la aplicación
+- .nojekyll: facilita la publicación en GitHub Pages
+
+PRUEBA EN ORDENADOR
+Abre index.html en un navegador de ordenador. Podrás navegar entre días,
+marcar ejercicios y registrar cargas. En algunos navegadores las funciones
+locales de archivos pueden estar restringidas: para instalarla en iOS debes
+publicarla en una dirección HTTPS.
+
+INSTALAR EN IPHONE / IPAD
+1. Crea un repositorio público en GitHub, por ejemplo 'mi-entreno'.
+2. Sube TODOS los archivos de esta carpeta al directorio raíz del repositorio.
+3. GitHub: Settings > Pages > Build and deployment > Deploy from a branch.
+   Selecciona rama main, carpeta /(root), y guarda.
+4. Abre en Safari la dirección que GitHub Pages indique, normalmente
+   https://TU-USUARIO.github.io/mi-entreno/
+5. En Safari pulsa Compartir > Añadir a pantalla de inicio > Añadir.
+6. Tras la primera carga, la app podrá funcionar sin conexión (conserva
+   el mismo icono de instalación).
+
+DATOS Y PRIVACIDAD
+- El seguimiento se guarda localmente en cada navegador/dispositivo.
+- NO existe una cuenta, nube ni sincronización automática entre iPhone/iPad.
+- En Ajustes puedes exportar e importar una copia JSON de todos los datos.
+- No introduzcas datos médicos personales en los archivos que publiques.
+- El programa por defecto arranca el lunes 21-12-2026, pero puedes modificarlo
+  en Ajustes; utiliza siempre un lunes.
+- Para rodillo: primera sesión registrada 15 min, segunda 25, tercera 30,
+  cuarta y posteriores 40. Puedes registrar el tiempo real.
+
+SALUD
+Programa de entrenamiento orientativo y adaptable. Ajusta la profundidad,
+las cargas y el rango de movimiento a tu tolerancia. Si aparecen dolor
+o síntomas articulares, reduce la carga y consulta a un profesional.
